@@ -1,0 +1,6 @@
+# Ignorar entorno virtual
+venv/
+__pycache__/
+
+# Ignorar archivos PDF generados
+*.pdf

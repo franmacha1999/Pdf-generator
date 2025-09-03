@@ -1,0 +1,43 @@
+# 🧾 Generador de Recibos en PDF
+
+Este proyecto genera **recibos en formato PDF** a partir de una plantilla HTML + CSS usando **Python**.  
+Se apoya en **Jinja2** para renderizar las plantillas y en **WeasyPrint** para convertirlas a PDF.
+
+---
+
+## 🚀 Tecnologías usadas
+- [Python 3.10+](https://www.python.org/)
+- [Jinja2](https://jinja.palletsprojects.com/)
+- [WeasyPrint](https://weasyprint.org/)
+
+---
+
+---
+
+## ⚙️ Instalación
+
+1. Cloná el repositorio:
+   ```bash
+   git clone https://github.com/tuusuario/pdf-generator.git
+   cd pdf-generator
+
+▶️ Uso
+
+Ejecutá el script:
+
+python sp-tutorial.py
+
+
+Ingresá:
+
+. Nombre del cliente
+
+. Lista de productos y precios
+
+El PDF se generará en:
+
+C:\Users\TU_USUARIO\OneDrive\Escritorio\pdf_generados
+
+Con nombre:
+
+recibo_NombreCliente_Fecha.pdf
